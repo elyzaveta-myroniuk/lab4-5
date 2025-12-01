@@ -1,0 +1,115 @@
+:root {
+    /*кольори*/
+    --color-orange: #FB8F1D;
+    --color-green: #1ABE84;
+    --color-dark: #202336;
+    --color-gray: #B8BECD;
+    --color-white: #FFFFFF;
+
+    /*шрифти*/
+    --font-heading: 'Playfair Display', serif; 
+    --font-body: 'Mulish', sans-serif;         
+    --font-ui: 'Inter', sans-serif;            
+    
+    --container-width: 1200px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    font-size: 17px;
+    color: var(--color-dark);
+    line-height: 1.6;
+    background-color: var(--color-white);
+    overflow-x: hidden;
+}
+
+/* контейнер з центруванням*/
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button {
+    font-family: var(--font-body);
+    font-weight: 700;
+    font-size: 17px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: 0.3s;
+    border: none;
+    outline: none;
+}
+
+.btn-orange {
+    background-color: #FB8F1D;
+    color: #FFFFFF;
+    font-family: 'Mulish', sans-serif;
+    font-weight: 700;
+    font-size: 17px;
+    padding: 12px 38px;
+    border: 1px solid #FB8F1D;
+}
+
+.btn-orange:hover {
+    background-color: #e07e19;
+    border-color: #e07e19;
+    transform: translateY(-2px);
+}
+
+.btn-white {
+    background-color: transparent;
+    color: #FB8F1D;
+    border: 1px solid #FB8F1D;
+    font-family: 'Mulish', sans-serif;
+    font-weight: 700;
+    font-size: 17px;
+    padding: 12px 38px;
+    margin-right: 18px;
+}
+
+.btn-white:hover {
+    background-color: #FB8F1D;
+    color: #FFFFFF;
+    transform: translateY(-2px);
+}
+@media (max-width: 600px) {
+    .container {
+        padding: 0 10px;
+    }
+}
+@media (max-width: 992px) {
+    .decor-plus,
+    .decor-circle-left,
+    .decor-circle-3,
+    .decor-plus-3,
+    .decor-plus-feat,
+    .decor-circle-feat-top,
+    .decor-circle-feat-bottom,
+    .decor-circle-5,
+    .decor-plus-5-bottom,
+    .decor-plus-5-top,
+    .decor-circle-6-left,
+    .decor-circle-6-right,
+    .decor-plus-6,
+    .decor-plus-7,
+    .decor-circle-7-left,
+    .decor-circle-7-right {
+        display: none !important;
+    }
+}

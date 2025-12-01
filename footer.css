@@ -1,0 +1,134 @@
+/* --- FOOTER --- */
+.footer {
+    width: 100%;
+    background-color: #F9F9FB;
+    padding: 100px 0 40px 0;
+}
+
+/* --- GRID (Сітка для колонок) --- */
+.footer-grid {
+    display: grid;
+    /* Перша колонка широка (2fr), інші три рівні (1fr) */
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 60px;
+    margin-bottom: 50px; /* Відступ від колонок до лінії знизу */
+}
+
+/* --- КОЛОНКИ --- */
+.footer__col {
+    display: flex;
+    flex-direction: column;
+}
+
+/* 1 колонка (About) */
+.footer__col--about .footer-logo {
+    width: 45px; /* Розмір лого */
+    height: auto;
+    margin-bottom: 30px;
+}
+
+.footer__col--about p {
+    font-family: 'Mulish', sans-serif;
+    font-size: 17px;
+    line-height: 30px;
+    color: #7D7987;
+    margin-bottom: 60px;
+    max-width: 300px;
+}
+
+.footer__col--about .copyright {
+    font-family: 'Mulish', sans-serif;
+    font-size: 17px;
+    color: #7D7987;
+}
+
+/* Заголовки (H4) */
+.footer__col h4 {
+    font-family: 'Mulish', sans-serif;
+    font-weight: 700;
+    font-size: 19px;
+    color: #000;
+    margin-bottom: 25px;
+}
+
+/* Посилання (a) */
+.footer__col a {
+    display: block;
+    font-family: 'Mulish', sans-serif;
+    font-size: 17px;
+    color: #7D7987;
+    margin-bottom: 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer__col a:hover {
+    color: #FB8F1D;
+}
+
+
+/* --- НИЖНІЙ БЛОК (Лінія + Соцмережі) --- */
+.footer-bottom {
+    display: flex;
+    flex-direction: column; /* Ставимо елементи стовпчиком */
+    align-items: center;    /* Центруємо все по горизонталі */
+    width: 100%;
+}
+
+/* Лінія розділювач */
+.footer-line {
+    width: 90%;             /* Ширина лінії (майже на весь екран) */
+    max-width: 1100px;      /* Але не ширше контейнера */
+    height: auto;
+    display: block;
+    margin-bottom: 30px;    /* Відступ від лінії вниз до іконок */
+    opacity: 0.2;           /* Можна зробити лінію трохи прозорою, якщо вона надто чорна */
+}
+
+/* Блок соцмереж */
+.footer-social {
+    display: flex;
+    justify-content: center;
+}
+
+.footer-social img {
+    height: 32px; /* Висота іконок */
+    width: auto;
+    display: block;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.footer-social img:hover {
+    opacity: 0.7;
+}
+
+
+/* --- RESPONSIVE (Адаптивність) --- */
+@media (max-width: 1100px) {
+    .footer-grid {
+        grid-template-columns: 1fr 1fr; /* 2 колонки */
+        text-align: center;
+        gap: 40px;
+    }
+
+    .footer__col--about {
+        grid-column: 1 / -1; /* На всю ширину */
+        align-items: center; /* Центруємо лого і текст */
+    }
+
+    .footer__col--about p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+@media (max-width: 700px) {
+    .footer-grid {
+        grid-template-columns: 1fr; /* 1 колонка */
+    }
+
+    .footer__col {
+        align-items: center;
+    }
+}

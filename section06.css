@@ -1,0 +1,145 @@
+/* (Testimonials)*/
+.testimonials {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+    padding: 80px 0;
+}
+
+.testimonials__img {
+    position: relative;
+    width: 100%;
+    max-width: 450px;
+    margin-left: auto;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.testimonials__img img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 16px;
+}
+
+.testimonials__text h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 36px;
+    color: #202336;
+    margin-bottom: 20px;
+
+    transform: translateY(-50px); 
+}
+
+.stars-container img {
+    height: 24px;
+    width: auto;
+    margin-bottom: 25px;
+    display: block;
+}
+
+.testimonials__text p {
+    font-family: 'Mulish', sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 36px;
+    color: #000000;
+    margin-bottom: 40px;
+    max-width: 450px;
+}
+
+.testimonials__text h4 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    color: #202336;
+    margin-bottom: 5px;
+}
+
+.testimonials__text span {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color: #85868C;
+    display: block;
+}
+
+.slider-nav {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    
+    background-color: #FFFFFF;
+    border-top-left-radius: 16px;
+    
+    display: flex;
+    gap: 15px;
+    padding: 15px 25px;
+}
+
+.nav-btn {
+    width: auto;
+    height: auto;
+    padding: 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.nav-btn img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: 0.25s ease;
+    filter: brightness(0); 
+}
+
+.nav-btn:hover img {
+    filter: brightness(0) invert(80%); 
+}
+
+
+
+@media (max-width: 900px) {
+    .testimonials {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 50px 0;
+    }
+    
+    .testimonials__text h2 {
+        transform: translateY(0); 
+    }
+
+    .testimonials__img {
+        order: -1; 
+        margin: 0 auto 40px auto;
+        max-width: 100%;
+    }
+
+    .testimonials__text p {
+        font-size: 18px; 
+        line-height: 28px;
+        margin: 0 auto 30px auto;
+    }
+    
+    .slider-nav {
+        position: absolute; 
+        bottom: 0;
+        right: 0;
+        background-color: #fff;
+        border-top-left-radius: 16px;
+    }
+    
+    .stars-container img {
+        margin: 0 auto 25px auto;
+    }
+
+    .decor-circle-6-left,
+    .decor-circle-6-right,
+    .decor-plus-6 {
+        display: none;
+    }
+}
